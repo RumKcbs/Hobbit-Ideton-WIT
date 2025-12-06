@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIT - Carbon Footprint Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WIT</h1>
+            <p class="tagline">Know Your Product's Carbon Footprint</p>
+        </header>
+        
+        <main>
+            <div class="calculator">
+                <h2>Carbon Footprint Calculator</h2>
+                
+                <div class="form-group">
+                    <label for="productName">Product Name</label>
+                    <input type="text" id="productName" placeholder="e.g., Cotton T-Shirt">
+                </div>
+                
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="electronics">Electronics</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="food">Food</option>
+                        <option value="furniture">Furniture</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="weight">Weight (grams)</label>
+                    <input type="number" id="weight" placeholder="e.g., 200" min="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="distance">Transportation Distance (km)</label>
+                    <input type="number" id="distance" placeholder="e.g., 100" min="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="transport">Transport Mode</label>
+                    <select id="transport">
+                        <option value="truck">Truck</option>
+                        <option value="air">Air</option>
+                        <option value="ship">Ship</option>
+                        <option value="train">Train</option>
+                    </select>
+                </div>
+                
+                <button id="calculateBtn">Calculate Footprint</button>
+                
+                <div id="result" class="result hidden">
+                    <h3>Carbon Footprint Result</h3>
+                    <div class="result-item">
+                        <span>Manufacturing:</span>
+                        <span id="manufacturing">-</span>
+                    </div>
+                    <div class="result-item">
+                        <span>Transportation:</span>
+                        <span id="transportation">-</span>
+                    </div>
+                    <div class="result-item total">
+                        <span>Total Carbon Footprint:</span>
+                        <span id="total">-</span>
+                    </div>
+                    <div class="impact">
+                        <div id="impactBar" class="impact-bar"></div>
+                        <div class="impact-labels">
+                            <span>Low</span>
+                            <span>Medium</span>
+                            <span>High</span>
+                        </div>
+                    </div>
+                    <p id="impactText" class="impact-text"></p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>© 2023 WIT - Making Carbon Footprint Transparent</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
